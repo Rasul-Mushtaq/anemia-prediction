@@ -15,5 +15,5 @@ This project implements a deep learning pipeline to identify signs of anemia by 
 ### Current Performance
 The model achieves approximately 78% validation accuracy with high recall for anemic cases. The prediction pipeline is verified to maintain parity between the training environment and the user interface.
 
-### Project Overview
-For this project I have used this public data set from Mendeley Data: [CP-AnemiC (A Conjunctival Pallor) Dataset from Ghana](https://data.mendeley.com/datasets/m53vz6b7fx/1)
+### Dataset
+For this project I have used this public dataset from Mendeley Data: [CP-AnemiC (A Conjunctival Pallor) Dataset from Ghana](https://data.mendeley.com/datasets/m53vz6b7fx/1)
